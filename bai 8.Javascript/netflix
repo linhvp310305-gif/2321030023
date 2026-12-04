@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ - Nexflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Đầu trang -->
+     <header>
+        <!-- Danh mục -->
+        <nav class="danh-muc">
+            <ul class="danh-sach-muc">
+                <img class="logo" src="logo.svg" alt="">
+                <li class="muc dang-chon"><a class="lien-ket-muc dang-chon" href="#">Trang chủ</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Nhân vật</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#"></a>Series</li>
+                <li class="muc"><a class="lien-ket-muc" href="#"></a>Phim</li>
+                <li class="muc"><a class="lien-ket-muc" href="#"></a>Mới & Phổ biến</li>
+                <li class="muc"><a class="lien-ket-muc" href="#"></a>Nexflix của tôi</li>
+                <li class="muc"><a class="lien-ket-muc" href="#"></a>Duyệt tin theo ngôn ngữ</li>
+            </ul>
+        </nav>
+        <div class="chuc-nang">
+            <img class="avata" src="avata.jpg" alt="">
+        </div>
+     </header>
+     <!-- Nội dung chính trang -->
+      <main>
+        <div class="banner">
+            <!-- <img class="banner-img" src="banner.jpg"> -->
+            <iframe class="video" src="https://www.youtube.com/embed/7r51cVHa5ek?si=GozC5YmHCpVKmTXU"></iframe>
+        </div>
+        <!-- Thể loại -->
+        <div class="the-loai">
+            <div class="ten-the-loai">
+                <p>Phổ biến</p>
+            </div>
+            <div class="danh-sach-phim">
+                <div onclick="chonPhim(1)" class="phim">
+                    <img src="pb1.png" alt="">
+                </div>
+                <div onclick="chonPhim(2)" class="phim">
+                    <img src="pb2.png" alt="">
+                </div>
+                <div onclick="chonPhim(3)" class="phim">
+                    <img src="pb3.png" alt="">
+                </div>
+                <div onclick="chonPhim(4)" class="phim">
+                    <img src="pb4.png" alt="">
+                </div>
+                <div onclick="chonPhim(5)" class="phim">
+                    <img src="pb5.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="the-loai">
+            <div class="ten-the-loai">
+                <p>Những bộ bạn có thể biết</p>
+            </div>
+            <div class="danh-sach-phim">
+                <div class="phim">
+                    <img src="ưa thích 1.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="ưa thích 2.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="ưa thích 3.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="ưa thích 4.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="ưa thích 5.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="the-loai">
+            <div class="ten-the-loai">
+                <p>Động vật</p>
+            </div>
+            <div class="danh-sach-phim">
+                <div class="phim">
+                    <img src="dv1.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="dv2.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="dv3.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="dv4.jpg" alt="">
+                </div>
+                <div class="phim">
+                    <img src="dv5.jpg" alt="">
+                </div>
+            </div>
+        </div>
+      </main>
+      <!-- Chân trang -->
+       <footer>
+            <div class="nhan-vat">
+                <p>Nhân vật</p>
+                <div class="danh-sach-nhan-vat">
+                    <div class="nv">
+                        <img src="ct1.jpg">
+                    </div>
+                    <div class="nv">
+                        <img src="ct2.jpg">
+                    </div>
+                    <div class="nv">
+                        <img src="ct3.jpg">
+                    </div>
+                    <div class="nv">
+                        <img src="ct1.jpg">
+                    </div>
+                    <div class="nv">
+                        <img src="ct3.jpg">
+                    </div>
+                </div>
+                <div class="thong-tin">
+                    <div class="">
+                    <ul class="damh-sach-thong-tin">
+                        <div class="cot-1">
+                            <li class="">Mô tả âm thanh</li>
+                            <li class="">Việc làm</li>
+                            <li>Tùy chọn cookie</li>
+                        </div>
+                        <div class="cot-2">
+                            <li class="">Thẻ quà tặng</li>
+                            <li class="">điều khoản sử dụng</li>
+                            <li>Trung tâm đa phương tiện</li>
+                        </div>
+                        <div class="cot-3">
+                            <li>Quyền riêng tư</li>
+                            <li>Liên hệ với chúng tôi</li>
+                            <li>Thông tin doanh nghiệp</li>
+                        </div>
+                        <div class="cot-4">
+                            <li>Quan hệ với nhà đầu tư</li>
+                            <li>Thông báo pháp lý</li>
+                        </div>
+                    </ul>
+                    </div>
+
+                </div>
+            </div>
+       </footer>
+       <script>
+        var danhSachVideo = [
+            {
+                id: 1,
+                duongDanAnh: "pb1.png",
+                duongDanYoutube: "https://www.youtube.com/embed/nfPjUm8hj4g?si=99TfiUBaNMW7VG5B",
+            },
+            {
+                id: 2,
+                duongDanAnh: "pb2.png",
+                duongDanYoutube: "https://www.youtube.com/embed/M802P8tgFOM?si=iV8_sQ08J3heB2hQ",
+            },
+            {
+                id: 3,
+                duongDanAnh: "pb3.png",
+                duongDanYoutube: "https://www.youtube.com/embed/ZQ_SjvoIR4k?si=nhjw-1GYG-IcCsoS",
+            },
+            {
+                id: 4,
+                duongDanAnh: "pb4.png",
+                duongDanYoutube: "https://www.youtube.com/embed/8KwElsTWd0o?si=JmfEpizR4Px2zfX9",
+            },
+            {
+                id: 5,
+                duongDanAnh: "pb5.png",
+                duongDanYoutube: "https://www.youtube.com/embed/VMlVpxki2po?si=lCmvf6OH-50FCqyH",
+            },
+        ];
+
+        function chonPhim(id){
+            for (let i = 0; i < danhSachVideo.length; i++){
+                if (danhSachVideo[i].id == id){
+                    //document.getElementsByClassName("banner-img")[0].src=danhSachVideo[i].duongDanAnh;
+                    document.getElementsByClassName("video")[0].src=danhSachVideo[i].duongDanYoutube;
+                }
+            }
+        }
+       </script>
+</body>
+</html>
+css
+body{
+    background-color: #1C1B20;
+    color: white;
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+    background-color: black;
+}
+
+.danh-sach-muc{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 0;
+}
+.lien-ket-muc{
+    text-decoration: none;
+    color: #BCBBBF;
+}
+.dang-chon{
+    background-color: #4C4B51;
+    color: white;
+}
+.muc{
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.logo{
+    width:5%;
+}
+.avata{
+    width: 40px;
+    border-radius: 10px;
+}
+.muc:hover{
+    background-color: grey;
+}
+.banner{
+    width:90%;
+    /* background-color: red; */
+    margin: 20px auto;
+}
+.banner-img{
+    width: 100%;
+    border-radius:20px;
+}
+.video{
+    width: 100%;
+    border-radius: 20px;
+    height: 600px;
+}
+.the-loai{
+    width: 90%;
+    /* background-color: red; */
+    margin: 10px auto;
+}
+.danh-sach-phim{
+    display: flex;
+    justify-content: space-between;
+}
+.phim{
+    width: 19%;
+    height: 20vh;
+    /* background-color: blue; */
+    img{
+    width: 100%;
+    border-radius: 20px;
+    }
+}
+.nhan-vat{
+    width: 90%;
+    margin: 10px auto;
+}
+.danh-sach-nhan-vat{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.nv{
+    gap: 20px;
+    width: 19%;
+    /* background-color: blue; */
+    img{
+    width: 100%;
+    border-radius: 50%;
+    }
+}
+.thong-tin{
+    color:#BCBBBF;
+}
+.danh-sach-thong-tin{
+    margin: 20px auto;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
