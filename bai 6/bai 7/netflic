@@ -232,41 +232,15 @@
             }
         }
 
-    }
-        {
-            id: 1,
-            ten: "Quỳnh búp bê",
-            duongDanAnh: "can this love.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/tNZG1aLBATY?si=KzrFUt3lqicHTGF2"
-        },
-        {
-            id: 2,
-            ten: "Về nhà đi con",
-            duongDanAnh: "Mai.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/HXWRTGbhb4U?si=PXTh51YQKy8MO2fR"
+    
+        
+          
 
-        },
-        {
-            id: 3,
-            ten: "Hoa hồng trên ngực trái",
-            duongDanAnh: "doraemon.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/ECy8UAT2tgg?si=uOQcBYSnDHVLj4K2"
+        
+        
+            
 
-        },
-        {
-            id: 4,
-            ten: "Hương vị tình thân",
-            duongDanAnh: "mùa rực rỡ của em.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/xpngc71-FCc?si=-3V_szGicJvL-ZjY"
-
-        },
-        {
-            id: 5,
-            ten: "Sống chung với mẹ chồng",
-            duongDanAnh: "adventure time.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/6r2hYdW2g0U?si=H_xvBaL10ZDknu3F"
-
-        },
+        
     ];
 
     function chonPhim(id){
@@ -279,14 +253,14 @@
     }
         {
             id: 1,
-            ten: "Tiếng yêu này anh dịch được không?",
+            ten: "Quỳnh ",
             duongDanAnh: "can this love.jpg",
             duongDanYoutube:"https://www.youtube.com/embed/tNZG1aLBATY?si=KzrFUt3lqicHTGF2"
         },
         {
             id: 2,
             ten: "SSD",
-            duongDanAnh: "Mai.jpg",
+            duongDanAnh: "",
             duongDanYoutube:"https://www.youtube.com/embed/HXWRTGbhb4U?si=PXTh51YQKy8MO2fR"
 
         },
@@ -313,48 +287,14 @@
         },
     ];
 
-    function chonPhim(id){
-        for (let i= 0; i < danhSachVid.length; i++){
-            if(danhSachVid[i].id ==id){
-                document.getElementsByClassName("video")[0].src =danhSachVid[i].duongDanYoutube
-            }
-        }
-
-    }"
-        },
-        {
-            id: 2,
-            ten: "SSD",
-            duongDanAnh: "Mai.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/HXWRTGbhb4U?si=PXTh51YQKy8MO2fR"
-
-        },
-        {
-            id: 3,
-            ten: "Âm thầm bên em",
-            duongDanAnh: "doraemon.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/ECy8UAT2tgg?si=uOQcBYSnDHVLj4K2"
-
-        },
-        {
-            id: 4,
-            ten: "Tìm em",
-            duongDanAnh: "mùa rực rỡ của em.jpg",
-            duongDanYoutube:"https://www.youtube.com/embed/xpngc71-FCc?si=-3V_szGicJvL-ZjY"
-
-        },
+    
         {
            
 
         },
     ];
 
-    function chonPhim(id){
-        for (let i= 0; i < danhSachVid.length; i++){
-            if(danhSachVid[i].id ==id){
-                document.getElementsByClassName("video")[0].src =danhSachVid[i].duongDanYoutube
-            }
-        }
+   
 
     }
 
